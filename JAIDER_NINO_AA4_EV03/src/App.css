@@ -1,0 +1,47 @@
+/* Estilos generales de la aplicacion */
+:root {
+  --verde: #2e5e2e;
+  --verde-claro: #e6f3dc;
+  --rojo: #b00020;
+  --fondo: #f4f6f4;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: var(--fondo); color: #222; }
+
+.navbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+  gap: 8px; background: var(--verde); color: #fff; padding: 12px 24px; }
+.navbar-titulo { font-weight: bold; font-size: 1.1rem; }
+.navbar-enlaces a { color: #fff; text-decoration: none; margin-left: 16px; padding-bottom: 4px; }
+.navbar-enlaces a.active { border-bottom: 2px solid #fff; font-weight: bold; }
+
+.contenedor { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+h1 { color: var(--verde); }
+
+.boton { display: inline-block; background: var(--verde); color: #fff; border: 0; padding: 7px 14px;
+  margin-right: 6px; text-decoration: none; cursor: pointer; font-size: 0.9rem; border-radius: 3px; }
+.boton-peligro { background: var(--rojo); }
+
+.resumen { display: flex; gap: 16px; flex-wrap: wrap; margin: 16px 0; }
+.resumen-dato { background: #fff; border-left: 5px solid var(--verde); padding: 12px 20px;
+  display: flex; flex-direction: column; min-width: 150px; }
+.resumen-numero { font-size: 1.8rem; font-weight: bold; color: var(--verde); }
+
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; }
+.tarjeta-galpon { background: #fff; border-top: 4px solid var(--verde); padding: 14px; border-radius: 4px; }
+.tarjeta-galpon h3 { margin-top: 0; color: var(--verde); }
+
+.filtro { margin: 12px 0; }
+.tabla { width: 100%; border-collapse: collapse; background: #fff; }
+.tabla th, .tabla td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+.tabla th { background: var(--verde); color: #fff; }
+
+.formulario { display: flex; flex-direction: column; max-width: 360px; }
+.formulario label { margin-top: 12px; font-weight: bold; }
+.formulario input, .formulario textarea { padding: 7px; font-size: 1rem; }
+.formulario .boton { margin-top: 18px; align-self: flex-start; }
+.error { color: var(--rojo); font-size: 0.9rem; margin-top: 3px; }
+
+.mensaje { padding: 10px 14px; border-radius: 3px; }
+.mensaje-exito { background: var(--verde-claro); color: var(--verde); }
+.mensaje-error { background: #fde8ec; color: var(--rojo); }
